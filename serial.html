@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>aslmedia</title>
+  <link rel="shortcut icon" href="/aslmedia.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+
+
+
+
+    .hover:hover {
+      background-color: #019789 !important;
+      color: #fff !important;
+      transition: 0.3s;
+    }
+
+    .bordreeed{
+    width:800px;
+    margin-top:15px ;
+    border: 1px solid #019789;
+    border-bottom: 50px;
+    overflow:hidden;
+    transform: translateX(32%);
+    }
+    .boredred {
+      background: rgb(255, 255, 255) !important;
+    }
+
+    .navbar-brand img {
+      max-width: 100%;
+      height: auto;
+      width: 50px;
+    }
+
+
+    .navbar-toggler img {
+      max-width: 100%;
+      height: auto;
+      width: 30px;
+    }
+
+    .modal {
+      z-index: 1085 !important;
+    }
+
+    .modal-backdrop {
+      z-index: 1080 !important;
+      background-color: rgba(0, 0, 0, 0.6) !important;
+    }
+
+    .modal-dialog {
+      max-width: 420px;
+    }
+
+    .modal-content {
+      background: #171717;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+    }
+
+    .modal-header {
+      border-bottom: none;
+      padding: 18px 20px;
+    }
+
+    .modal-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .modal-body {
+      padding: 18px 20px 24px 20px;
+    }
+
+    .btn-vk {
+      height: 40px;
+      background: #4a86d8;
+      color: #fff;
+      border: none;
+      border-radius:0;
+    }
+    .btn-vk:hover {
+      height: 40px;
+      background: #4a86d8;
+      color: #fff;
+      border: none;
+      border-radius:0;
+    }
+
+    .btn-secondary-outline {
+      background: transparent;
+      color: #ddd;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-primary-green {
+      background: #0ea58d;
+      color: #fff;
+      border: none;
+    }
+
+    .form-control {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      color: #fff;
+    }
+
+    .form-label {
+      color: #bdbdbd;
+      font-size: 0.9rem;
+    }
+
+    .modal .mb-3 {
+      margin-bottom: 14px;
+    }
+
+    .btn-close.btn-close-white {
+      filter: invert(1);
+    }
+
+    .container {
+      padding: 0;
+      height: 120vh;
+      border-radius: 15px 15px 0 0 !important;
+      margin-top: 20px !important;
+      background-color: #202020;
+    }
+
+    body {
+      background-color: #363636;
+    }
+
+    .bor {
+      border-radius: 15px 15px 0 0 !important;
+      background: linear-gradient(29deg, #019789, #019789) !important;
+      border-bottom: 5px solid rgba(0, 0, 0, 0.192) !important;
+    }
+  </style>
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body bor" data-bs-theme="dark">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDark"
+          aria-controls="offcanvasDark">
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarColor01">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDark" aria-controls="offcanvasDark"><img src="logo.png" width="30px"
+                  alt=""></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="/index.html"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                  height="20" fill="currentColor" class="bi bi-house-door-fill" viewBox="0 0 16 16">
+                  <path
+                    d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5" />
+                </svg></a>
+
+          </ul>
+
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search">
+            <button class="btn btn-outline-light" type="submit">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search"
+                viewBox="0 0 16 16">
+                <path
+                  d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+              </svg>
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </nav>
+
+
+
+
+
+
+
+
+
+<div id="myCarousel" class="carousel slide bordreeed" data-bs-ride="carousel">
+
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://pic.rutubelist.ru/video/2025-09-29/6f/c8/6fc884ce0ac7515e7b77fde3335ca54d.jpg" class="d-block w-100" alt="Slide 1">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.ytimg.com/vi/LwWN_ZUVTnM/maxresdefault.jpg" class="d-block w-100" alt="Slide 2">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.ytimg.com/vi/PMNmm5y93kE/maxresdefault.jpg" class="d-block w-100" alt="Slide 3">
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="py-4">
+      <div class="d-flex flex-wrap justify-content-center" id="main"></div>
+    </div>
+
+
+    <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="offcanvasDark"
+      aria-labelledby="offcanvasDarkLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkLabel"><img src="/aslmedia.png" width="80px" alt=""> aslmedia.net
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="list-group list-group-flush">
+          <div class="d-flex gap-2 p-3 border-bottom border-secondary">
+            <button class="btn flex-grow-1 bordered"
+              style="border-radius: 0px; background: linear-gradient(29deg, #019789, #019789);" data-bs-toggle="modal"
+              data-bs-target="#loginModal">Войти</button>
+            <button class="btn flex-grow-1 bordered" style="color: #fff;">Подписка</button>
+          </div>
+
+          <div class="list-group list-group-flush" style="border-top:3px solid #019789;">
+            <h6 class="p-3 mb-0 mt-2 text-secondary">Ijtimoiy tarmoqlar</h6>
+
+            <a href="#" style="background-color: #202020; border-bottom: #202020;"
+              class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+              <i class="bi bi-envelope"></i><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                <path
+                  d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+              </svg> Pochta
+            </a>
+            <a href="#" style="background-color: #202020; border-bottom: #202020;"
+              class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+              <i class="bi bi-telegram"></i><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                fill="currentColor" class="bi bi-telegram" viewBox="0 0 16 16">
+                <path
+                  d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.287 5.906q-1.168.486-4.666 2.01-.567.225-.595.442c-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294q.39.01.868-.32 3.269-2.206 3.374-2.23c.05-.012.12-.026.166.016s.042.12.037.141c-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8 8 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629q.14.092.27.187c.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.4 1.4 0 0 0-.013-.315.34.34 0 0 0-.114-.217.53.53 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09" />
+              </svg> Telegram
+            </a>
+            <a href="#" style="background-color: #202020; border-bottom: #202020;"
+              class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+              <i class="bi bi-vimeo"></i><img src="/icons8-vk-500.png" width="20px" alt=""> Vkontakte
+            </a>
+          </div>
+          <h6 class="p-3 mb-0 text-secondary">Menyular</h6>
+
+          <a href="/index.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-play-circle"></i><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+              fill="currentColor" class="bi bi-youtube" viewBox="0 0 16 16">
+              <path
+                d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z" />
+            </svg> Tomosha qilishingiz kerak
+          </a>
+          <a href="/more-watch.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-tv"></i><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+              class="bi bi-film" viewBox="0 0 16 16">
+              <path
+                d="M0 1a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1zm4 0v6h8V1zm8 8H4v6h8zM1 1v2h2V1zm2 3H1v2h2zM1 7v2h2V7zm2 3H1v2h2zm-2 3v2h2v-2zM15 1h-2v2h2zm-2 3v2h2V4zm2 3h-2v2h2zm-2 3v2h2v-2zm2 3h-2v2h2z" />
+            </svg> Ko'p marta ko'rilgan
+          </a>
+          <a href="/lastest.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-star"></i><img src="/icons8-новинка-24.png" width="20" alt=""> So'ngi qo'shilgan
+          </a>
+          <a href="/kino.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-film"></i> <img src="/icons8-play-в-круге-100.png" width="20px" alt=""> Filmlar (Kinolar)
+          </a>
+          <a href="#" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-collection"></i><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+              fill="currentColor" class="bi bi-collection-play-fill" viewBox="0 0 16 16">
+              <path
+                d="M2.5 3.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1zm2-2a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM0 13a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 16 13V6a1.5 1.5 0 0 0-1.5-1.5h-13A1.5 1.5 0 0 0 0 6zm6.258-6.437a.5.5 0 0 1 .507.013l4 2.5a.5.5 0 0 1 0 .848l-4 2.5A.5.5 0 0 1 6 12V7a.5.5 0 0 1 .258-.437" />
+            </svg> Seriallar (Seriallar)
+          </a>
+          <a href="/multfilm.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-play-btn"></i>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-play-btn"
+              viewBox="0 0 16 16">
+              <path d="M11.596 8.697l-6.5 4.5V4.197l6.5 4.5z" />
+            </svg> Multfilmlar (Multklar)
+          </a>
+          <a href="/tv.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-broadcast"></i><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+              fill="currentColor" class="bi bi-tv-fill" viewBox="0 0 16 16">
+              <path
+                d="M2.5 13.5A.5.5 0 0 1 3 13h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5M2 2h12s2 0 2 2v6s0 2-2 2H2s-2 0-2-2V4s0-2 2-2" />
+            </svg> Onlayn TV
+          </a>
+          <a href="/dasturlar.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-chat-dots"></i><img src="/icons8-windows-10-480.png" width="20" alt=""> So'ft (Dasturlar)
+          </a>
+          <a href="/games.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-joystick"></i><img src="/icons8-ps-controller-100-2.png" width="20" alt=""> Uynlar
+            (O'yinlar)
+          </a>
+        </div>
+
+        <div class="list-group list-group-flush">
+          <h6 class="p-3 mb-0 mt-2 text-secondary">Foydalanuvchilar</h6>
+
+          <a href="/index.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-folder"></i><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+              fill="currentColor" class="bi bi-folder-fill" viewBox="0 0 16 16">
+              <path
+                d="M9.828 3h3.982a2 2 0 0 1 1.992 2.181l-.637 7A2 2 0 0 1 13.174 14H2.825a2 2 0 0 1-1.991-1.819l-.637-7a2 2 0 0 1 .342-1.31L.5 3a2 2 0 0 1 2-2h3.672a2 2 0 0 1 1.414.586l.828.828A2 2 0 0 0 9.828 3m-8.322.12q.322-.119.684-.12h5.396l-.707-.707A1 1 0 0 0 6.172 2H2.5a1 1 0 0 0-1 .981z" />
+            </svg> Zakladki
+          </a>
+          <a href="#" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-clock-history"></i><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+              fill="currentColor" class="bi bi-clock-history" viewBox="0 0 16 16">
+              <path
+                d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z" />
+              <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z" />
+              <path
+                d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5" />
+            </svg> Avval ko'rilganlar
+          </a>
+          <a href="#" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-heart"></i><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+              fill="currentColor" class="bi bi-download" viewBox="0 0 16 16">
+              <path
+                d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+              <path
+                d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z" />
+            </svg> Sizning filmlaringiz
+          </a>
+          <a href="#" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-collection"></i><img src="/icons8-коллекция-100.png" width="20" alt=""> Kolleksiyalar
+          </a>
+          <a href="/index.html" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-fire"></i><img src="/icons8-трофей-чемпионата-европы-100-2.png" width="20" alt=""> TOP-100
+          </a>
+          <a href="#" style="background-color: #202020; border-bottom: #202020;"
+            class="list-group-item hover list-group-item-dark text-white text-decoration-none d-flex align-items-center gap-2">
+            <i class="bi bi-gem"></i><img src="/icons8-бриллиант-100.png" width="20" alt=""> Zakaz
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+
+  <div class="modal fade bordereeed" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">
+            <img src="/aslmedia.png" width="36" alt="logo"> <span>AsilMedia</span>
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <a herf="https://vk.com/?u=2&to=L2FsX2ZlZWQucGhw" class="btn btn-vk w-100 mb-3">ВОЙТИ ЧЕРЕЗ ВК</a>
+
+          <div class="text-center text-secondary mb-3">ИЛИ<hr></div>
+          
+          <form>
+            <div class="mb-3">
+              <label for="loginEmail" class="form-label">Логин:</label>
+              <input type="text" class="form-control" id="loginEmail" placeholder="" required>
+            </div>
+            <div class="mb-3">
+              <label for="loginPassword" class="form-label">пароль</label>
+              <input type="password" class="form-control" id="loginPassword" placeholder="" required>
+            </div>
+
+            <div class="d-flex gap-2 mb-3">
+              <button type="button" class="btn flex-fill btn-secondary-outline">СБРОСИТЬ ПАРОЛЬ</button>
+              <button type="button" class="btn flex-fill btn-secondary-outline">РЕГИСТРАЦИЯ</button>
+            </div>
+
+            <button type="submit" class="btn btn-primary-green w-100">ВОЙТИ НА САЙТ</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  </div>
+
+
+
+
+  
+  <script src="db.js"></script>
+  <script src="/serial.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
